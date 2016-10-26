@@ -22,18 +22,23 @@ En consecuencia, las Cortes aprueban y el pueblo español
 ratifica la siguiente
 CONSTITUCIÓN
 TÍTULO PRELIMINAR
+
 Artículo 1.
 1. España se constituye en un Estado social y democrático de
 Derecho, que propugna como valores superiores de su ordenamiento
 jurídico la libertad, la justicia, la igualdad y el pluralismo político.
+
 2. La soberanía nacional reside en el pueblo español, del que
 emanan los poderes del Estado.
+
 3. La forma política del Estado español es la Monarquía parlamentaria.
+
 Artículo 2.
 La Constitución se fundamenta en la indisoluble unidad de la
 Nación española, patria común e indivisible de todos los españoles, y
 reconoce y garantiza el derecho a la autonomía de las nacionalidades
 y regiones que la integran y la solidaridad entre todas ellas.
+
 Artículo 3.
 1. El castellano es la lengua española oficial del Estado. Todos los
 españoles tienen el deber de conocerla y el derecho a usarla.
@@ -41,6 +46,7 @@ españoles tienen el deber de conocerla y el derecho a usarla.
 respectivas Comunidades Autónomas de acuerdo con sus Estatutos.
 3. La riqueza de las distintas modalidades lingüísticas de España
 es un patrimonio cultural que será objeto de especial respeto y protección.
+
 Artículo 4.
 1. La bandera de España está formada por tres franjas horizontales,
 roja, amarilla y roja, siendo la amarilla de doble anchura que
@@ -48,8 +54,10 @@ cada una de las rojas.
 2. Los Estatutos podrán reconocer banderas y enseñas propias
 de las Comunidades Autónomas. Estas se utilizarán junto a la bandera
 de España en sus edificios públicos y en sus actos oficiales.
+
 Artículo 5.
 La capital del Estado es la villa de Madrid.
+
 Artículo 6.
 Los partidos políticos expresan el pluralismo político, concurren a
 la formación y manifestación de la voluntad popular y son instrumento
@@ -57,6 +65,7 @@ fundamental para la participación política. Su creación y el
 ejercicio de su actividad son libres dentro del respeto a la Constitución
 y a la ley. Su estructura interna y funcionamiento deberán ser
 democráticos.
+
 Artículo 7.
 Los sindicatos de trabajadores y las asociaciones empresariales
 contribuyen a la defensa y promoción de los intereses económicos y
@@ -81,12 +90,11 @@ Autónomas
 Madrid,
 capital
 Partidos
-políticos
-Sindicatos y
-asociaciones
+políticos Sindicatos y asociaciones
 empresariales
 dad son libres dentro del respeto a la Constitución y a la ley. Su
 estructura interna y funcionamiento deberán ser democráticos.
+
 Artículo 8.
 1. Las Fuerzas Armadas, constituidas por el Ejército de Tierra, la
 Armada y el Ejército del Aire, tienen como misión garantizar la soberanía
@@ -94,6 +102,7 @@ e independencia de España, defender su integridad territorial y
 el ordenamiento constitucional.
 2. Una ley orgánica regulará las bases de la organización militar
 conforme a los principios de la presente Constitución.
+
 Artículo 9.
 1. Los ciudadanos y los poderes públicos están sujetos a la Constitución
 y al resto del ordenamiento jurídico.
@@ -107,8 +116,10 @@ normativa, la publicidad de las normas, la irretroactividad de las disposiciones
 sancionadoras no favorables o restrictivas de derechos
 individuales, la seguridad jurídica, la responsabilidad y la interdicción
 de la arbitrariedad de los poderes públicos.
+
 TÍTULO I
 De los derechos y deberes fundamentales
+
 Artículo 10.
 1. La dignidad de la persona, los derechos inviolables que le son
 inherentes, el libre desarrollo de la personalidad, el respeto a la ley y
@@ -119,8 +130,10 @@ libertades que la Constitución reconoce se interpretarán de conformidad
 con la Declaración Universal de Derechos Humanos y los tratados
 y acuerdos internacionales sobre las mismas materias ratificados
 por España.
+
 CAPÍTULO PRIMERO
 De los españoles y los extranjeros
+
 Artículo 11.
 1. La nacionalidad española se adquiere, se conserva y se pierde
 de acuerdo con lo establecido por la ley.
@@ -142,8 +155,10 @@ Nacionalidad
 aun cuando no reconozcan a sus ciudadanos un derecho recíproco,
 podrán naturalizarse los españoles sin perder su nacionalidad de
 origen.
+
 Artículo 12.
 Los españoles son mayores de edad a los 18 años.
+
 Artículo 13.
 1. Los extranjeros gozarán en España de las libertades públicas
 que garantiza el presente Título en los términos que establezcan los
@@ -158,20 +173,24 @@ excluidos de la extradición los delitos políticos, no considerándose
 como tales los actos de terrorismo.
 4. La ley establecerá los términos en que los ciudadanos de otros
 países y los apátridas podrán gozar del derecho de asilo en España.
+
 CAPÍTULO SEGUNDO
 Derechos y libertades
+
 Artículo 14.
 Los españoles son iguales ante la ley, sin que pueda prevalecer
 discriminación alguna por razón de nacimiento, raza, sexo, religión,
 opinión o cualquier otra condición o circunstancia personal o social.
 SECCIÓN 1.ª
 De los derechos fundamentales y de las libertades públicas
+
 Artículo 15.
 Todos tienen derecho a la vida y a la integridad física y moral, sin
 que, en ningún caso, puedan ser sometidos a tortura ni a penas o
 tratos inhumanos o degradantes. Queda abolida la pena de muerte,
 salvo lo que puedan disponer las leyes penales militares para tiempos
 de guerra.
+
 Artículo 16
 1. Se garantiza la libertad ideológica, religiosa y de culto de los
 individuos y las comunidades sin más limitación, en sus manifestaciones,
@@ -195,6 +214,7 @@ ideológica y
 religiosa
 la y mantendrán las consiguientes relaciones de cooperación con la
 Iglesia Católica y las demás confesiones.
+
 Artículo 17.
 1. Toda persona tiene derecho a la libertad y a la seguridad. Nadie
 puede ser privado de su libertad, sino con la observancia de lo establecido
@@ -214,6 +234,7 @@ y judiciales, en los términos que la ley establezca.
 producir la inmediata puesta a disposición judicial de toda persona
 detenida ilegalmente. Asimismo, por ley se determinará el plazo
 máximo de duración de la prisión provisional.
+
 Artículo 18.
 1. Se garantiza el derecho al honor, a la intimidad personal y
 familiar y a la propia imagen.
@@ -225,12 +246,14 @@ de las postales, telegráficas y telefónicas, salvo resolución judicial.
 4. La ley limitará el uso de la informática para garantizar el honor
 y la intimidad personal y familiar de los ciudadanos y el pleno ejercicio
 de sus derechos.
+
 Artículo 19.
 Los españoles tienen derecho a elegir libremente su residencia y a
 circular por el territorio nacional.
 Asimismo, tienen derecho a entrar y salir libremente de España en
 los términos que la ley establezca. Este derecho no podrá ser limitado
 por motivos políticos o ideológicos.
+
 Artículo 20.
 1. Se reconocen y protegen los derechos:
 a) A expresar y difundir libremente los pensamientos, ideas y
@@ -267,6 +290,7 @@ desarrollen y, especialmente, en el derecho al honor, a la intimidad,
 a la propia imagen y a la protección de la juventud y de la infancia.
 5. Sólo podrá acordarse el secuestro de publicaciones, grabaciones
 y otros medios de información en virtud de resolución judicial.
+
 Artículo 21.
 1. Se reconoce el derecho de reunión pacífica y sin armas. El ejercicio
 de este derecho no necesitará autorización previa.
@@ -274,7 +298,8 @@ de este derecho no necesitará autorización previa.
 manifestaciones se dará comunicación previa a la autoridad, que
 sólo podrá prohibirlas cuando existan razones fundadas de alteración
 del orden público, con peligro para personas o bienes.
-Artículo 22.
+A
+rtículo 22.
 1. Se reconoce el derecho de asociación.
 2. Las asociaciones que persigan fines o utilicen medios tipificados
 como delito son ilegales.
@@ -291,6 +316,7 @@ elegidos en elecciones periódicas por sufragio universal.
 2. Asimismo, tienen derecho a acceder en condiciones de igualdad
 a las funciones y cargos públicos, con los requisitos que señalen
 las leyes.
+
 Artículo 24
 1. Todas las personas tienen derecho a obtener tutela efectiva
 de los jueces y tribunales en el ejercicio de sus derechos e intereses
@@ -315,6 +341,7 @@ inocencia.
 La ley regulará los casos en que, por razón de parentesco o de
 secreto profesional, no se estará obligado a declarar sobre hechos
 presuntamente delictivos.
+
 Artículo 25.
 1. Nadie puede ser condenado o sancionado por acciones u omisiones
 que en el momento de producirse no constituyan delito, falta
@@ -332,6 +359,7 @@ Social, así como al acceso a la cultura y al desarrollo integral de su
 personalidad.
 3. La Administración civil no podrá imponer sanciones que,
 directa o subsidiariamente, impliquen privación de libertad.
+
 Artículo 26.
 Se prohíben los Tribunales de Honor en el ámbito de la Administración
 civil y de las organizaciones profesionales.
@@ -375,6 +403,7 @@ Derecho a la
 educación
 10. Se reconoce la autonomía de las Universidades, en los términos
 que la ley establezca.
+
 Artículo 28.
 1. Todos tienen derecho a sindicarse libremente. La ley podrá
 limitar o exceptuar el ejercicio de este derecho a las Fuerzas o Institutos
@@ -397,9 +426,11 @@ ley.
 Cuerpos sometidos a disciplina militar podrán ejercer este derecho
 sólo individualmente y con arreglo a lo dispuesto en su legislación
 específica.
+
 SECCIÓN 2.ª
 De los derechos y deberes de los
 ciudadanos
+
 Artículo 30.
 1. Los españoles tienen el derecho y el deber de defender a
 España.
@@ -436,6 +467,7 @@ Sistema
 tributario
 3. Sólo podrán establecerse prestaciones personales o patrimoniales
 de carácter público con arreglo a la ley.
+
 Artículo 32.
 1. El hombre y la mujer tienen derecho a contraer matrimonio
 con plena igualdad jurídica.
@@ -450,6 +482,7 @@ de acuerdo con las leyes.
 causa justificada de utilidad pública o interés social, mediante la
 correspondiente indemnización y de conformidad con lo dispuesto
 por las leyes.
+
 Artículo 34.
 1. Se reconoce el derecho de fundación para fines de interés
 general, con arreglo a la ley.
@@ -462,11 +495,13 @@ través del trabajo y a una remuneración suficiente para satisfacer sus
 necesidades y las de su familia, sin que en ningún caso pueda hacerse
 discriminación por razón de sexo.
 2. La ley regulará un estatuto de los trabajadores.
+
 Artículo 36.
 La ley regulará las peculiaridades propias del régimen jurídico de
 los Colegios Profesionales y el ejercicio de las profesiones tituladas.
 La estructura interna y el funcionamiento de los Colegios deberán ser
 democráticos.
+
 Artículo 37.
 1. La ley garantizará el derecho a la negociación colectiva laboral
 entre los representantes de los trabajadores y empresarios, así como
@@ -495,8 +530,10 @@ Se reconoce la libertad de empresa en el marco de la economía de
 mercado. Los poderes públicos garantizan y protegen su ejercicio y
 la defensa de la productividad, de acuerdo con las exigencias de la
 economía general y, en su caso, de la planificación.
+
 CAPÍTULO TERCERO
 De los principios rectores de la política social y económica
+
 Artículo 39.
 1. Los poderes públicos aseguran la protección social, económica
 y jurídica de la familia.
@@ -509,6 +546,7 @@ habidos dentro o fuera del matrimonio, durante su minoría de edad y
 en los demás casos en que legalmente proceda.
 4. Los niños gozarán de la protección prevista en los acuerdos
 internacionales que velan por sus derechos.
+
 Artículo 40.
 1. Los poderes públicos promoverán las condiciones favorables
 para el progreso social y económico y para una distribución de la
@@ -520,16 +558,19 @@ garantice la formación y readaptación profesionales; velarán por la
 seguridad e higiene en el trabajo y garantizarán el descanso necesario,
 mediante la limitación de la jornada laboral, las vacaciones perió-
 dicas retribuidas y la promoción de centros adecuados.
+
 Artículo 41.
 Los poderes públicos mantendrán un régimen público de Seguridad
 Social para todos los ciudadanos, que garantice la asistencia y
 prestaciones sociales suficientes ante situaciones de necesidad,
 especialmente en caso de desempleo. La asistencia y prestaciones
 complementarias serán libres.
+
 Artículo 42.
 El Estado velará especialmente por la salvaguardia de los derechos
 económicos y sociales de los trabajadores españoles en el
 extranjero y orientará su política hacia su retorno.
+
 Artículo 43.
 1. Se reconoce el derecho a la protección de la salud.
 2. Compete a los poderes públicos organizar y tutelar la salud
@@ -560,11 +601,13 @@ todos al respecto.
 3. Los poderes públicos fomentarán la educación sanitaria, la
 educación física y el deporte. Asimismo facilitarán la adecuada utilización
 del ocio.
+
 Artículo 44.
 1. Los poderes públicos promoverán y tutelarán el acceso a la
 cultura, a la que todos tienen derecho.
 2. Los poderes públicos promoverán la ciencia y la investigación
 científica y técnica en beneficio del interés general.
+
 Artículo 45.
 1. Todos tienen el derecho a disfrutar de un medio ambiente adecuado
 para el desarrollo de la persona, así como el deber de conservarlo.
@@ -575,12 +618,14 @@ en la indispensable solidaridad colectiva.
 3. Para quienes violen lo dispuesto en el apartado anterior, en los
 términos que la ley fije se establecerán sanciones penales o, en su
 caso, administrativas, así como la obligación de reparar el daño causado.
+
 Artículo 46.
 Los poderes públicos garantizarán la conservación y promoverán
 el enriquecimiento del patrimonio histórico, cultural y artístico de los
 pueblos de España y de los bienes que lo integran, cualquiera que
 sea su régimen jurídico y su titularidad. La ley penal sancionará los
 atentados contra este patrimonio.
+
 Artículo 47.
 Todos los españoles tienen derecho a disfrutar de una vivienda
 digna y adecuada. Los poderes públicos promoverán las condiciones
@@ -589,10 +634,12 @@ este derecho, regulando la utilización del suelo de acuerdo con el
 interés general para impedir la especulación.
 La comunidad participará en las plusvalías que genere la acción
 urbanística de los entes públicos.
+
 Artículo 48.
 Los poderes públicos promoverán las condiciones para la participación
 libre y eficaz de la juventud en el desarrollo político, social,
 económico y cultural.
+
 Artículo 49.
 Los poderes públicos realizaran una política de previsión, tratamiento,
 rehabilitación e integración de los disminuidos físicos, sensoriales
@@ -620,6 +667,7 @@ disminuidos
 físicos
 que requieran y los ampararán especialmente para el disfrute de los
 derechos que este Título otorga a todos los ciudadanos.
+
 Artículo 50.
 Los poderes públicos garantizarán, mediante pensiones adecuadas
 y periódicamente actualizadas, la suficiencia económica a los ciudadanos
@@ -627,6 +675,7 @@ durante la tercera edad. Asimismo, y con independencia de
 las obligaciones familiares, promoverán su bienestar mediante un
 sistema de servicios sociales que atenderán sus problemas específicos
 de salud, vivienda, cultura y ocio.
+
 Artículo 51.
 1. Los poderes públicos garantizarán la defensa de los consumidores
 y usuarios, protegiendo, mediante procedimientos eficaces, la
@@ -638,6 +687,7 @@ los términos que la ley establezca.
 3. En el marco de lo dispuesto por los apartados anteriores, la ley
 regulará el comercio interior y el régimen de autorización de productos
 comerciales.
+
 Artículo 52.
 La ley regulará las organizaciones profesionales que contribuyan a
 la defensa de los intereses económicos que les sean propios. Su
@@ -645,6 +695,7 @@ estructura interna y funcionamiento deberán ser democráticos.
 CAPÍTULO CUARTO
 De las garantías de las libertades
 y derechos fundamentales
+
 Artículo 53.
 1. Los derechos y libertades reconocidos en el Capítulo Segundo
 del presente Título vinculan a todos los poderes públicos. Sólo por
@@ -657,6 +708,7 @@ Segundo ante los Tribunales ordinarios por un procedimiento basado
 en los principios de preferencia y sumariedad y, en su caso, a través
 del recurso de amparo ante el Tribunal Constitucional. Este último
 recurso será aplicable a la objeción de conciencia reconocida en el
+
 artículo 30.
 3. El reconocimiento, el respeto y la protección de los principios
 reconocidos en el Capítulo Tercero informarán la legislación positiva,
@@ -674,6 +726,7 @@ libertades y
 derechos
 Recurso de
 amparo
+
 Artículo 54.
 Una ley orgánica regulará la institución del Defensor del Pueblo,
 como alto comisionado de las Cortes Generales, designado por éstas
@@ -683,6 +736,7 @@ cuenta a las Cortes Generales.
 CAPÍTULO QUINTO
 De la suspensión de los derechos
 y libertades
+
 Artículo 55.
 1. Los derechos reconocidos en los artículos 17, 18, apartados 2
 y 3, artículos 19, 20, apartados 1, a) y d), y 5, artículos 21, 28, apartado
@@ -701,8 +755,10 @@ terroristas.
 La utilización injustificada o abusiva de las facultades reconocidas
 en dicha ley orgánica producirá responsabilidad penal, como violación
 de los derechos y libertades reconocidos por las leyes.
+
 TÍTULO II
 De la Corona
+
 Artículo 56.
 1. El Rey es el Jefe del Estado, símbolo de su unidad y permanencia,
 arbitra y modera el funcionamiento regular de las instituciones,
@@ -716,6 +772,7 @@ correspondan a la Corona.
 Sus actos estarán siempre refrendados en la forma establecida
 en el artículo 64, careciendo de validez sin dicho refrendo, salvo lo
 dispuesto en el artículo 65, 2.
+
 Artículo 57.
 1. La Corona de España es hereditaria en los sucesores de S. M.
 Don Juan Carlos I de Borbón, legítimo heredero de la dinastía históri-
@@ -750,6 +807,7 @@ por una ley orgánica.
 Artículo 58.
 La Reina consorte o el consorte de la Reina no podrán asumir funciones
 constitucionales, salvo lo dispuesto para la Regencia.
+
 Artículo 59.
 1. Cuando el Rey fuere menor de edad, el padre o la madre del
 Rey y, en su defecto, el pariente mayor de edad más próximo a suceder
@@ -769,6 +827,7 @@ una, tres o cinco personas.
 edad.
 5. La Regencia se ejercerá por mandato constitucional y siempre
 en nombre del Rey.
+
 Artículo 60.
 1. Será tutor del Rey menor la persona que en su testamento
 hubiese nombrado el Rey difunto, siempre que sea mayor de edad y
@@ -785,6 +844,7 @@ La Regencia
 Tutela del Rey
 2. El ejercicio de la tutela es también incompatible con el de todo
 cargo o representación política.
+
 Artículo 61.
 1. El Rey, al ser proclamado ante las Cortes Generales, prestará
 juramento de desempeñar fielmente sus funciones, guardar y hacer
@@ -793,6 +853,7 @@ y de las Comunidades Autónomas.
 2. El Príncipe heredero, al alcanzar la mayoría de edad, y el
 Regente o Regentes al hacerse cargo de sus funciones, prestarán el
 mismo juramento, así como el de fidelidad al Rey.
+
 Artículo 62.
 Corresponde al Rey:
 a) Sancionar y promulgar las leyes.
@@ -823,6 +884,7 @@ para obligarse internacionalmente por medio de tratados, de conformidad
 con la Constitución y las leyes.
 3. Al Rey corresponde, previa autorización de las Cortes Generales,
 declarar la guerra y hacer la paz.
+
 Artículo 64.
 1. Los actos del Rey serán refrendados por el Presidente del
 Gobierno y, en su caso, por los Ministros competentes. La propuesta y
@@ -836,6 +898,7 @@ Rey
 Refrendo de
 los actos del
 Rey
+
 Artículo 65.
 1. El Rey recibe de los Presupuestos del Estado una cantidad global
 para el sostenimiento de su Familia y Casa, y distribuye libremente
@@ -846,6 +909,7 @@ TÍTULO III
 De las Cortes Generales
 CAPÍTULO PRIMERO
 De las Cámaras
+
 Artículo 66.
 1. Las Cortes Generales representan al pueblo español y están
 formadas por el Congreso de los Diputados y el Senado.
@@ -862,6 +926,7 @@ mandato imperativo.
 3. Las reuniones de Parlamentarios que se celebren sin convocatoria
 reglamentaria no vincularán a las Cámaras, y no podrán ejercer
 sus funciones ni ostentar sus privilegios.
+
 Artículo 68.
 1. El Congreso se compone de un mínimo de 300 y un máximo
 de 400 Diputados, elegidos por sufragio universal, libre, igual, directo
@@ -924,6 +989,7 @@ todo caso, la adecuada representación proporcional.
 6. El Senado es elegido por cuatro años. El mandato de los Senadores
 termina cuatro años después de su elección o el día de la disolución
 de la Cámara.
+
 Artículo 70.
 1. La ley electoral determinará las causas de inelegibilidad e
 incompatibilidad de los Diputados y Senadores, que comprenderán
@@ -939,6 +1005,7 @@ f) A los miembros de las Juntas Electorales.
 2. La validez de las actas y credenciales de los miembros de
 ambas Cámaras estará sometida al control judicial, en los términos
 que establezca la ley electoral.
+
 Artículo 71.
 1. Los Diputados y Senadores gozarán de inviolabilidad por las
 opiniones manifestadas en el ejercicio de sus funciones.
@@ -963,6 +1030,7 @@ e inmunidad
 parlamentarias
 4. Los Diputados y Senadores percibirán una asignación que
 será fijada por las respectivas Cámaras.
+
 Artículo 72.
 1. Las Cámaras establecen sus propios Reglamentos, aprueban
 autónomamente sus presupuestos y, de común acuerdo, regulan el
@@ -976,6 +1044,7 @@ Cortes Generales aprobado por mayoría absoluta de cada Cámara.
 3. Los Presidentes de las Cámaras ejercen en nombre de las mismas
 todos los poderes administrativos y facultades de policía en el
 interior de sus respectivas sedes.
+
 Artículo 73.
 1. Las Cámaras se reunirán anualmente en dos períodos ordinarios
 de sesiones: el primero, de septiembre a diciembre, y el segundo,
@@ -986,6 +1055,7 @@ absoluta de los miembros de cualquiera de las Cámaras. Las
 sesiones extraordinarias deberán convocarse sobre un orden del
 día determinado y serán clausuradas una vez que éste haya sido
 agotado.
+
 Artículo 74.
 1. Las Cámaras se reunirán en sesión conjunta para ejercer las
 competencias no legislativas que el Título II atribuye expresamente a
@@ -999,6 +1069,7 @@ una Comisión Mixta compuesta de igual número de Diputados y
 Senadores. La Comisión presentará un texto que será votado por
 ambas Cámaras. Si no se aprueba en la forma establecida, decidirá el
 Congreso por mayoría absoluta.
+
 Artículo 75.
 1. Las Cámaras funcionarán en Pleno y por Comisiones.
 2. Las Cámaras podrán delegar en las Comisiones Legislativas
@@ -1020,6 +1091,7 @@ las Cámaras
 El Pleno y las
 Comisiones de
 las Cámaras
+
 Artículo 76.
 1. El Congreso y el Senado, y, en su caso, ambas Cámaras conjuntamente,
 podrán nombrar Comisiones de investigación sobre
@@ -1031,6 +1103,7 @@ oportunas.
 2. Será obligatorio comparecer a requerimiento de las Cámaras.
 La ley regulará las sanciones que puedan imponerse por incumplimiento
 de esta obligación.
+
 Artículo 77.
 1. Las Cámaras pueden recibir peticiones individuales y colectivas,
 siempre por escrito, quedando prohibida la presentación directa
@@ -1038,6 +1111,7 @@ por manifestaciones ciudadanas.
 2. Las Cámaras pueden remitir al Gobierno las peticiones que
 reciban. El Gobierno está obligado a explicarse sobre su contenido,
 siempre que las Cámaras lo exijan.
+
 Artículo 78.
 1. En cada Cámara habrá una Diputación Permanente compuesta
 por un mínimo de veintiún miembros, que representarán a los grupos
@@ -1053,6 +1127,7 @@ Permanentes seguirán ejerciendo sus funciones hasta la constitución
 de las nuevas Cortes Generales.
 4. Reunida la Cámara correspondiente, la Diputación Permanente
 dará cuenta de los asuntos tratados y de sus decisiones.
+
 Artículo 79.
 1. Para adoptar acuerdos, las Cámaras deben estar reunidas
 reglamentariamente y con asistencia de la mayoría de sus miembros.
@@ -1062,6 +1137,7 @@ especiales que establezcan la Constitución o las leyes orgánicas y las
 que para elección de personas establezcan los Reglamentos de las
 Cámaras.
 3. El voto de Senadores y Diputados es personal e indelegable.
+
 Artículo 80.
 Las sesiones plenarias de las Cámaras serán públicas, salvo acuerdo
 en contrario de cada Cámara, adoptado por mayoría absoluta o
@@ -1079,6 +1155,7 @@ Publicidad de
 las sesiones
 CAPÍTULO SEGUNDO
 De la elaboración de las leyes
+
 Artículo 81.
 1. Son leyes orgánicas las relativas al desarrollo de los derechos
 fundamentales y de las libertades públicas, las que aprueben los
@@ -1087,6 +1164,7 @@ previstas en la Constitución.
 2. La aprobación, modificación o derogación de las leyes orgánicas
 exigirá mayoría absoluta del Congreso, en una votación final
 sobre el conjunto del proyecto.
+
 Artículo 82.
 1. Las Cortes Generales podrán delegar en el Gobierno la potestad
 de dictar normas con rango de ley sobre materias determinadas
@@ -1113,6 +1191,7 @@ legales que han de ser refundidos.
 6. Sin perjuicio de la competencia propia de los Tribunales, las
 leyes de delegación podrán establecer en cada caso fórmulas adicionales
 de control.
+
 Artículo 83.
 Las leyes de bases no podrán en ningún caso:
 a) Autorizar la modificación de la propia ley de bases.
@@ -1133,9 +1212,11 @@ textos legales
 Limitación a
 las leyes de
 bases
+
 Artículo 85.
 Las disposiciones del Gobierno que contengan legislación delegada
 recibirán el título de Decretos Legislativos.
+
 Artículo 86.
 1. En caso de extraordinaria y urgente necesidad, el Gobierno
 podrá dictar disposiciones legislativas provisionales que tomarán la
@@ -1153,6 +1234,7 @@ especial y sumario.
 3. Durante el plazo establecido en el apartado anterior las Cortes
 podrán tramitarlos como proyectos de ley por el procedimiento de
 urgencia.
+
 Artículo 87.
 1. La iniciativa legislativa corresponde al Gobierno, al Congreso
 y al Senado, de acuerdo con la Constitución y los Reglamentos de las
@@ -1168,6 +1250,7 @@ En todo caso se exigirán no menos de 500.000 firmas acreditadas. No
 procederá dicha iniciativa en materias propias de ley orgánica, tributarias
 o de carácter internacional, ni en lo relativo a la prerrogativa de
 gracia.
+
 Artículo 88.
 Los proyectos de ley serán aprobados en Consejo de Ministros, que
 los someterá al Congreso, acompañados de una exposición de motivos
@@ -1199,6 +1282,7 @@ Proyectos de
 ley
 Proposiciones
 de ley
+
 Artículo 90.
 1. Aprobado un proyecto de ley ordinaria u orgánica por el Congreso
 de los Diputados, su Presidente dará inmediata cuenta del
@@ -1216,10 +1300,12 @@ las enmiendas, aceptándolas o no por mayoría simple.
 enmendar el proyecto se reducirá al de veinte días naturales en los
 proyectos declarados urgentes por el Gobierno o por el Congreso de
 los Diputados.
+
 Artículo 91.
 El Rey sancionará en el plazo de quince días las leyes aprobadas
 por las Cortes Generales, y las promulgará y ordenará su inmediata
 publicación.
+
 Artículo 92.
 1. Las decisiones políticas de especial trascendencia podrán ser
 sometidas a referéndum consultivo de todos los ciudadanos.
@@ -1228,8 +1314,10 @@ del Presidente del Gobierno, previamente autorizada por el Congreso
 de los Diputados.
 3. Una ley orgánica regulará las condiciones y el procedimiento
 de las distintas modalidades de referéndum previstas en esta Constitución.
+
 CAPÍTULO TERCERO
 De los Tratados Internacionales
+
 Artículo 93.
 Mediante ley orgánica se podrá autorizar la celebración de tratados
 por los que se atribuya a una organización o institución internacional
@@ -1238,6 +1326,7 @@ Corresponde a las Cortes Generales o al Gobierno, según los
 casos, la garantía del cumplimiento de estos tratados y de las resoluciones
 emanadas de los organismos internacionales o supranacionales
 titulares de la cesión.
+
 Artículo 94.
 1. La prestación del consentimiento del Estado para obligarse
 por medio de tratados o convenios requerirá la previa autorización
@@ -1284,6 +1373,7 @@ se utilizará el mismo procedimiento previsto para su aprobación en
 el artículo 94.
 TÍTULO IV
 Del Gobierno y de la Administración
+
 Artículo 97.
 El Gobierno dirige la política interior y exterior, la Administración
 civil y militar y la defensa del Estado. Ejerce la función ejecutiva y la
@@ -1314,6 +1404,7 @@ El Gobierno
 Composición y
 estatuto del
 Gobierno
+
 Artículo 99.
 1. Después de cada renovación del Congreso de los Diputados, y
 en los demás supuestos constitucionales en que así proceda, el Rey,
@@ -1340,12 +1431,14 @@ nuevas elecciones con el refrendo del Presidente del Congreso.
 Artículo 100.
 Los demás miembros del Gobierno serán nombrados y separados
 por el Rey, a propuesta de su Presidente.
+
 Artículo 101.
 1. El Gobierno cesa tras la celebración de elecciones generales,
 en los casos de pérdida de la confianza parlamentaria previstos en la
 Constitución, o por dimisión o fallecimiento de su Presidente.
 2. El Gobierno cesante continuará en funciones hasta la toma de
 posesión del nuevo Gobierno.
+
 Artículo 102.
 1. La responsabilidad criminal del Presidente y los demás miembros
 del Gobierno será exigible, en su caso, ante la Sala de lo Penal
@@ -1356,6 +1449,7 @@ ser planteada por iniciativa de la cuarta parte de los miembros del
 Congreso, y con la aprobación de la mayoría absoluta del mismo.
 3. La prerrogativa real de gracia no será aplicable a ninguno de
 los supuestos del presente artículo.
+
 Artículo 103.
 1. La Administración Pública sirve con objetividad los intereses
 generales y actúa de acuerdo con los principios de eficacia, jerarquía,
@@ -1385,6 +1479,7 @@ acceso a la función pública de acuerdo con los principios de mérito y
 capacidad, las peculiaridades del ejercicio de su derecho a sindicación,
 el sistema de incompatibilidades y las garantías para la imparcialidad
 en el ejercicio de sus funciones.
+
 Artículo 104.
 1. Las Fuerzas y Cuerpos de seguridad, bajo la dependencia del
 Gobierno, tendrán como misión proteger el libre ejercicio de los
@@ -1414,9 +1509,11 @@ servicios públicos.
 Artículo 107.
 El Consejo de Estado es el supremo órgano consultivo del Gobierno.
 Una ley orgánica regulará su composición y competencia.
+
 TÍTULO V
 De las relaciones entre el Gobierno
 y las Cortes Generales
+
 Artículo 108.
 El Gobierno responde solidariamente en su gestión política ante el
 Congreso de los Diputados.
@@ -1452,6 +1549,7 @@ de los miembros del Gobierno.
 las Cámaras y a sus Comisiones y la facultad de hacerse oír en ellas,
 y podrán solicitar que informen ante las mismas funcionarios de sus
 Departamentos.
+
 Artículo 111.
 1. El Gobierno y cada uno de sus miembros están sometidos a
 las interpelaciones y preguntas que se le formulen en las Cámaras.
